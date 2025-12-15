@@ -1,0 +1,44 @@
+.container{
+    display: grid;
+    grid-template-areas:
+    'header header  header  header  header'
+    'nav main main  main sidebar'
+    'footer footer footer footer footer ';
+    gap: 10px;
+    padding: 20px;
+    
+    
+}
+
+.container div{
+    text-align: center;
+    font-size: 55px;
+    color: white;
+}
+.case1{
+    grid-area: header;
+    background-color: blue;
+    padding: 40px;
+    
+}
+
+.case2{
+    grid-area: nav;
+    background-color: lightskyblue;
+    padding: 100px;
+}
+.case3{
+    grid-area: main;
+    background-color: lightskyblue;
+    padding: 300px;
+}
+.case4{
+    grid-area: sidebar;
+    background-color: lightskyblue;
+    padding: 100px;
+}
+.case5{
+    grid-area: footer;
+    background-color: blue;
+    padding: 40px;
+}
